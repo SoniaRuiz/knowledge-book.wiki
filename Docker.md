@@ -18,7 +18,7 @@ Working with Docker, there are two main concepts you are going to hear about con
 
 In summary, the image is the virtual file that contains the raw instructions to build the executable app, and the executable app is the container itself.
 
-### Where to store Docker Images? 
+## Docker Hub
 
 [Docker Hub](https://hub.docker.com/) is an online platform that allows creating individual Docker repositories. A Docker repository is a personal account space where you can store one or more versions of the same Docker image, which are represented by tags.
 
