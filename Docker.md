@@ -14,9 +14,21 @@ But what does this definition mean? It means that you admiringly can forget abou
 
 ## Images and containers
 
-Working with Docker, there are two main concepts you are going to hear about constantly: images and containers. An **image** is the virtual file or template that contains the whole set of instructions to build a container. An image is the raw Docker file you will directly download from the developer's repository to your local. On the other hand, a **container** is the executable object directly generated from the image. A container will be the virtual object that represents the snapshot of the app developer's laptop.
+Working with Docker, there are two main concepts you are going to hear about constantly: images and containers. An **image** is the virtual file or template that contains the whole set of instructions to build a container. An image is the raw Docker file you will directly download from [Docker Hub](https://hub.docker.com/) developer's repository to your local. On the other hand, a **container** is the executable object directly generated from the image. A container will be the virtual object that represents the snapshot of the app developer's laptop.
 
 In summary, the image is the virtual file that contains the raw instructions to build the executable app, and the executable app is the container itself.
+
+### Where to store Docker Images? 
+
+[Docker Hub](https://hub.docker.com/) is an online platform that allows creating individual Docker repositories. A Docker repository is a personal account space where you can store one or more versions of the same Docker image, which are represented by tags.
+
+Let us focus on the following image obtained from the [Ubuntu Docker Repository](https://hub.docker.com/_/ubuntu?tab=tags):
+
+
+
+
+
+
 
 ## Managing a docker object
 
