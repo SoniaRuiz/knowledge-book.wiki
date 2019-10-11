@@ -18,4 +18,6 @@ Working with Docker, there are two main concepts you are going to hear about con
 
 In summary, the image is the virtual file that contains the raw instructions to build the executable app, and the executable app is the container itself.
 
+## Managing a docker object
+
 ## Creating a docker object
