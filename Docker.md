@@ -1,6 +1,6 @@
 # Introduction
 
-Nowadays, almost all companies and scientific labs which work with data are also becoming software producers. In some cases, the main reason for this software development is to publish effective scientific work. In other cases, its final aim might be just packing together a set of related functions that works for a similar final objective. However, in both cases, the final produced software tool becomes highly shareable.
+Nowadays, almost all companies and scientific labs which work with data are also becoming software producers. In some cases, the main reason for this software development is to publish effective scientific work. In other cases, its final aim might be just putting together a set of related functions that work for a similar final objective. However, in both cases, the final produced software tool becomes highly shareable.
 
 And it is this characteristic, the shareability of the software produced, that makes Docker so interesting and useful for software producers and consumers. 
 
