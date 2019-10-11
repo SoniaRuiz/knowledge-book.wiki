@@ -8,6 +8,10 @@ All these reasons make [Docker Platform](https://www.docker.com/) really interes
 
 ## What is docker?
 
+[Docker Platform](https://www.docker.com/) is a software platform created in 2013 by [Docker, Inc.](https://en.wikipedia.org/wiki/Docker,_Inc.) which its main objective is to build, share, and run any software app anywhere, independently of the platform and environment where it is executed.
+
+But what does the definition above mean? It means that you admiringly can forget about dependencies, libraries, compatibility, etc. to make the app run correctly. To some extent, you could think Docker as a *black box*, as a snapshot of the developer's laptop where she or he developt the software you are about to make use of. Thus, everything you need is already there, inside the Docker object, with no compatibility issues at all, ready to be used.
+
 ## Managing a docker object
 
 ## Creating a docker object
