@@ -68,12 +68,14 @@ Grouping the input data that share different similarities into clusters - called
  Max.   :54.90          Max.   :81.30   Max.   :30.40            Max.   :34.80   Max.   :69.00           Max.   :61.40  
 ```
 ![Clusting Example. Source: https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjuzr7WlbflAhWz8uAKHVa7A_oQjhx6BAgBEAI&url=https%3A%2F%2Fdatawookie.netlify.com%2Fblog%2F2015%2F10%2Fmonthofjulia-day-30-clustering%2F&psig=AOvVaw0LXwnHec-xxDOj8ghrjRgN&ust=1572084388370759](https://datawookie.netlify.com/img/2015/09/xclara-clusters-colour.png)
+<sub><sup>Image source: [MonthOfJulia Day 30: Clustering](https://datawookie.netlify.com/blog/2015/10/monthofjulia-day-30-clustering/)</sup></sub>
 
 ### Density estimation
 
 Determine the distribution of data within the input space, known as **density estimation**. In other words, the aim of density estimation is to use statistical models to find an underlying probability distribution that is the main reason of the observed variables. A widely known density estimation algorithm is Kernel Density Estimation (KDE). Although KDE algorithm has a very intimidating name, it can be used to visualize the continuous "shape" of some data instead of using its discrete version through a histogram.
 
 ![KDE image - Source: https://blogs.sas.com/content/iml/2016/07/27/visualize-kernel-density-estimate.html#prettyPhoto/1/](https://blogs.sas.com/content/iml/files/2016/07/kdecomponents2.png)
+<sub><sup>Image source: [How to visualize a kernel density estimate](https://blogs.sas.com/content/iml/2016/07/27/visualize-kernel-density-estimate.html)</sup></sub>
 
 ### Visualization
 
