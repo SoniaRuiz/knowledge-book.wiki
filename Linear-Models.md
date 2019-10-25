@@ -23,7 +23,20 @@ Let's consider a simple approach based on curve fitting. In particular, we will 
 
 ![function_linearmodels_2](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_2.gif)
 
-This polynomial function ![function_linearmodels_3](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_3.gif) is a *nonlinear function* of *x* (all *x* values are raised to the power of *j*) and a *linear function* of the coefficients *w*. In other words, this function is linear in the unknown parameters (we are not given an input vector of *w*). Functions, such as polynomials, are called **linear models**.
+This polynomial function ![function_linearmodels_3](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_3.gif) is a *nonlinear function* of *x* (because all *x* values are raised to the power of *j*) and a *linear function* of the coefficients *w*. In other words, this function is linear in the unknown parameters (we are not given an input vector of *w*). Functions, such as polynomials, are called **linear models**.
+
+### Determining the values of the coefficients
+
+The values of the coefficients (*w*) can be discovered by minimizing an error function that measures the misfit between the function ![function_linearmodels_3](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_3.gif), for any given value of w, and the training set data points.
+
+Which kind of error function shall we choose? Let's try it first with the sum of the squares of the errors between the predictions ![function_linearmodels_4](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_4.gif) for each input *x* value and its corresponding target figure *t* so that we minimize:
+
+![function_linearmodels_5](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_5.gif)
+
+The following image might be useful to visualize the overall problem. The *x* axis represents all data points from the input vector whereas the *y* axis represents the target figures corresponding to each x value. The red curve is the result of the function ![function_linearmodels_4](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_4.gif) and each vertical green bar is showing the error function: (one half of) the displacements of each data point from the function ![function_linearmodels_4](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_4.gif). Our aim is **to reduce the size of each green bar to the minimum**, so we could finally asses the hidden function ![function_linearmodels](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels.gif).
+
+![function_linearmodels_6](https://github.com/SoniaRuiz/blog/blob/master/images/function_linearmodels_6.PNG).
+
 
 
 
