@@ -14,7 +14,9 @@ The Machine Learning concept comprises different techniques whereby it is possib
 
 When the training data - the data we want machines learning about - comprises not only the input vectors but also their corresponding target vectors.
 
-**Classification** is a supervised learning method used when the target vectors consist of a finite number of discrete categories.
+### Classification
+
+Classification is a supervised learning method used when the target vectors consist of a finite number of discrete categories.
 
 The *iris* dataset available in R, for instance, can be used in classification problems because it provides different input vectors (*"Sepal.Length", "Sepal.Width", "Petal.Length" and "Petal.With"*) and a target vector (*"Species"*) with a finite number of categories (*"setosa", "versicolor" and "virginica"*).
 
@@ -29,7 +31,9 @@ The *iris* dataset available in R, for instance, can be used in classification p
  Max.   :7.900   Max.   :4.400   Max.   :6.900   Max.   :2.500  
 ```
 
-**Regression** is also a supervised learning method but only used when the target vectors consist of one or more continuous variables.
+### Regression
+
+Regression is also a supervised learning method but only used when the target vectors consist of one or more continuous variables.
 
 The *longley* R dataset is an example of this type of data. It presents a collection of inputs vectors (*"GNP.deflator", "GNP", "Unemployed", "Armed.Forces", "Population", "Year"*) and a numeric vector output (*"Employed"*).
 
@@ -45,9 +49,12 @@ The *longley* R dataset is an example of this type of data. It presents a collec
 ```
 ## Unsupervised learning
 
-When the training data consists of a set of input vectors x without any corresponding target values. The main aim of unsupervised learning problems can be summarised in the following ideas:
+When the training data consists of a set of input vectors x without any corresponding target values. The main aim of unsupervised learning problems can be summarised in the following ideas.
 
-* Grouping the input data that share different similarities into clusters - called **clustering** (a widely known clustering algorithm is [K-Means](https://stanford.edu/~cpiech/cs221/handouts/kmeans.html)). Below, an example dataset which can be used in a clustering problem:
+### Clustering
+
+Grouping the input data that share different similarities into clusters - called **clustering** (a widely known clustering algorithm is [K-Means](https://stanford.edu/~cpiech/cs221/handouts/kmeans.html)). Below, an example dataset which can be used in a clustering problem:
+
 ```R
 > library(cluster.datasets)
 > data(acidosis.patients)
@@ -60,10 +67,14 @@ When the training data consists of a set of input vectors x without any correspo
  3rd Qu.:49.45          3rd Qu.:41.98   3rd Qu.:24.52            3rd Qu.:26.93   3rd Qu.:52.58           3rd Qu.:42.30  
  Max.   :54.90          Max.   :81.30   Max.   :30.40            Max.   :34.80   Max.   :69.00           Max.   :61.40  
 ```
-![Clusting Example. Source: https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj3l9qllbflAhXQDmMBHce9AB0Qjhx6BAgBEAI&url=http%3A%2F%2Fblog.aylien.com%2Fnew-feature-news-api-clustering%2F&psig=AOvVaw0LXwnHec-xxDOj8ghrjRgN&ust=1572084388370759](http://blog.aylien.com/wp-content/uploads/2016/06/Screen-Shot-2016-08-10-at-16.21.08-731x398.png)
+![Clusting Example. Source: https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjuzr7WlbflAhWz8uAKHVa7A_oQjhx6BAgBEAI&url=https%3A%2F%2Fdatawookie.netlify.com%2Fblog%2F2015%2F10%2Fmonthofjulia-day-30-clustering%2F&psig=AOvVaw0LXwnHec-xxDOj8ghrjRgN&ust=1572084388370759](https://datawookie.netlify.com/img/2015/09/xclara-clusters-colour.png)
 
-* Determine the distribution of data within the input space, known as **density estimation**. In other words, the aim of density estimation is to use statistical models to find an underlying probability distribution that is the main cause of the observed variables. A widely known density estimation algorithm is Kernel Density Estimation (KDE). Although KDE algorithm has a very intimidating name, it can be used to visualize the continuous "shape" of some data instead of its discrete version through a histogram.
+### Density estimation
+
+Determine the distribution of data within the input space, known as **density estimation**. In other words, the aim of density estimation is to use statistical models to find an underlying probability distribution that is the main reason of the observed variables. A widely known density estimation algorithm is Kernel Density Estimation (KDE). Although KDE algorithm has a very intimidating name, it can be used to visualize the continuous "shape" of some data instead of using its discrete version through a histogram.
 
 ![KDE image - Source: https://blogs.sas.com/content/iml/2016/07/27/visualize-kernel-density-estimate.html#prettyPhoto/1/](https://blogs.sas.com/content/iml/files/2016/07/kdecomponents2.png)
 
-* Project the data from a high-dimensional space down to two or three dimensions for the purpose of **visualization**.
+### Visualization
+
+This unsupervised method consist of projecting the data from a high-dimensional space down to two or three dimensions for the purpose of **visualization**.
