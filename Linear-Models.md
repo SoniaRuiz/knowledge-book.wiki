@@ -4,6 +4,8 @@ What is a **linear model**? We might have heard about it countless times but, do
 
 Before going deeper into the linear model's details, you may first want to have a look at the [[Machine Learning Terminology|Machine Learning Terminology]] post. 
 
+This post has been created following an example given in the first chapter of the [Pattern Recognition and Machine Learning](https://www.springer.com/gp/book/9780387310732) book, whose author is Christofer Bishop.
+
 ## Introducing the problem
 
 Let's imagine a simple regression problem where we are given a training dataset formed by N observations of *x* (the input vector *x*) and their corresponding target values *y* (the target vector *y*). Additionally, let's suppose that:
