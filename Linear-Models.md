@@ -8,7 +8,7 @@ Let us start from the very beginning by defining different widely-used Machine L
 
 Have you ever asked yourself what is the difference between Artificial Intelligence and Machine Learning concepts? Well, **Artificial Intelligence** is the concept of machines being able to perform tasks in a way that we would consider "smart". **Machine Learning** however is the current application of AI, where we just give machines access to data and let them learn for themselves (source [Forbes](https://www.forbes.com/sites/bernardmarr/2016/12/06/what-is-the-difference-between-artificial-intelligence-and-machine-learning/)).
 
-The Machine Learning concept comprises different techniques whereby it is possible to make machines learning from diverse sets of data. Among the most important ones we can highlight **supervised learning** and **unsupervised learning**.
+The Machine Learning concept comprises different techniques whereby it is possible to make machines learning from diverse sets of data. Among the most important ones, we can highlight **supervised learning** and **unsupervised learning**.
 
 ### Supervised learning
 
@@ -45,3 +45,20 @@ The *longley* R dataset is an example of this type of data. It presents a collec
 ```
 ### Unsupervised learning
 
+When the training data consists of a set of input vectors x without any corresponding target values. The main aim of unsupervised learning problems can be summarised in the following ideas:
+
+* Grouping the input data that share different similarities into clusters - called **clustering**. A widely known clustering algorithm is [K-Means](https://stanford.edu/~cpiech/cs221/handouts/kmeans.html). Below, an example dataset which can be used in a clustering problem.
+```R
+> library(cluster.datasets)
+> data(acidosis.patients)
+> summary(acidosis.patients)
+ ph.cerebrospinal.fluid    ph.blood     hco3.cerebrospinal.fluid   hco3.blood    co2.cerebrospinal.fluid   co2.blood    
+ Min.   :38.50          Min.   :32.80   Min.   : 9.80            Min.   : 4.20   Min.   :17.80           Min.   :12.90  
+ 1st Qu.:45.67          1st Qu.:37.20   1st Qu.:19.43            1st Qu.:19.00   1st Qu.:40.38           1st Qu.:30.25  
+ Median :48.05          Median :39.55   Median :22.65            Median :23.30   Median :45.25           Median :35.70  
+ Mean   :47.52          Mean   :41.55   Mean   :21.91            Mean   :22.72   Mean   :45.57           Mean   :36.44  
+ 3rd Qu.:49.45          3rd Qu.:41.98   3rd Qu.:24.52            3rd Qu.:26.93   3rd Qu.:52.58           3rd Qu.:42.30  
+ Max.   :54.90          Max.   :81.30   Max.   :30.40            Max.   :34.80   Max.   :69.00           Max.   :61.40  
+```
+* Determine the distribution of data within the input space, known as **density estimation**.
+* Project the data from a high-dimensional space down to two or three dimensions for the purpose of **visualization**.
